@@ -1,0 +1,43 @@
+const eventRouter = require("./event");
+const announcementRouter = require("./announcement");
+const notesRouter = require("./notes");
+const blogRouter = require("./blog");
+const studentRouter = require("./student");
+const reportRouter = require("./report");
+const teamRouter = require("./teams");
+const dashRouter = require("./dashboard");
+const authorization = require("./authorization");
+const exploreRouter = require("./explore");
+const railwayRouter = require("./railway");
+const developerRouter = require("./developer");
+const tmlRouter = require("./tml");
+const alumniRouter = require("./alumni");
+const Notification = require("./notification");
+const AttendanceTracker = require("./attendanceTracker");
+const academicCalendar = require("./AcademicCalendar");
+const formsRouter = require("./form");
+const permissionRouter = require("./permissions");
+
+const initRoutes = (app) => {
+  app.use("/api/v1/events", eventRouter);
+  app.use("/api/v1/blog", blogRouter);
+  app.use("/api/v1/notes", notesRouter);
+  app.use("/api/v1/announcements", announcementRouter);
+  app.use("/api/v1/student", studentRouter);
+  app.use("/api/v1/dashboard", dashRouter);
+  app.use("/api/v1/report", reportRouter);
+  app.use("/api/v1/teams", teamRouter);
+  app.use("/api/v1/auth", authorization);
+  app.use("/api/v1/explore", exploreRouter);
+  app.use("/api/v1/railway", railwayRouter);
+  app.use("/api/v1/developer", developerRouter);
+  app.use("/api/v1/tml", tmlRouter);
+  app.use("/api/v1/alumni", alumniRouter);
+  app.use("/api/v1/notification", Notification);
+  app.use("/api/v1/attendanceTracker", AttendanceTracker);
+  app.use("/api/v1/academicCalendar", academicCalendar);
+  app.use("/api/v1/forms", formsRouter);
+  app.use("/api/v1/permissions", permissionRouter);
+};
+
+module.exports = initRoutes;

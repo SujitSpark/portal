@@ -1,0 +1,42 @@
+[
+  {
+    "branch": "IOT",
+    "points": "900"
+  },
+  {
+    "branch": "FE",
+    "points": "610"
+  },
+  {
+    "branch": "EXTC",
+    "points": "540"
+  },
+  {
+    "branch": "CE(C)",
+    "points": "90"
+  },
+  {
+    "branch": "CE(D)",
+    "points": "120"
+  },
+  {
+    "branch": "ECS",
+    "points": "40"
+  },
+  {
+    "branch": "IT",
+    "points": "270"
+  },
+  {
+    "branch": "AIML",
+    "points": "200"
+  },
+  {
+    "branch": "AIDS",
+    "points": "100"
+  },
+  {
+    "branch": "MECH",
+    "points": "50"
+  }
+]

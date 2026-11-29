@@ -1,0 +1,1 @@
+{"version":3,"sources":["webpack://src/Components/LandingPage.css"],"names":[],"mappings":"AAAA,KACE,sBACF,CAEA,wBAGE,kBACF","file":"12.6204fb4b.chunk.css","sourcesContent":["html {\r\n  scroll-behavior: smooth;\r\n}\r\n\r\n#events,\r\n#about,\r\n#contact {\r\n  scroll-margin: 20px;\r\n}\r\n"]}
